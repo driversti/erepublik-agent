@@ -47,4 +47,4 @@ Farming CLIs are dry-run unless `-- --execute` is added. The UI dashboard binds 
 - `Forbidden` from a deploy endpoint means IP/account flagged: abort the run, never retry.
 - Telegram is a silent no-op when `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID` are unset.
 - `config/settings.json` is UI-editable and gitignored; after the first run it replaces `.env` for the settings it seeds. `.env`, `sessions/`, and the profile hold credentials/cookies: never commit or paste them.
-- eRepublik API reference: `~/KnowledgeBase/Erepublik/API/README.md`.
+- eRepublik API reference: `../API/README.md`.
